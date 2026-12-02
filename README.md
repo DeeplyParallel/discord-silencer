@@ -4,6 +4,10 @@ Lower Discord's volume with one click from the Windows system tray, without muti
 
 I made this because I kept trying to watch YouTube videos while people were talking in voice chat, and muting Discord wasn't what I wanted. Now I just click the tray icon to turn Discord down, and click again to turn it back up.
 
+![Discord Silencer tray icon](screenshots/tray-icon.png)
+
+![Discord Silencer right-click menu](screenshots/menu.png)
+
 ## How it works
 
 - **Left-click** the tray icon to switch between **Normal** and **Quiet**
